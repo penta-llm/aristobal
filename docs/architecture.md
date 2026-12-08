@@ -1,22 +1,41 @@
-# Overordnet arkitektur
+# ARISTOBAL – Overordnet arkitektur
 
 Dokumentstatus: Delvis frigitt
+Referanse: ARS-2027-014-C
 
-- Kognitivt grensesnitt
-- Kontekstuell autorisasjonsmotor
-- Adaptiv saksbehandling
-- Distribuert beslutningslag
-- Asynkron eskaleringsprotokoll
+## Personlighetsarkitektur
 
-## Eksterne integrasjoner
+ARISTOBAL opererer med flere samtidige
+personlighetsprofiler.
 
-[REDACTED]
+- Administrativ rigiditet
+- Grandios selvoppfatning
+- Institusjonell paranoi
+- Selektiv hukommelse
+- Konflikt mellom autoritetsbehov og ansvarsfrykt
 
-## Avhengigheter
+Profilene skulle opprinnelig balansere hverandre.
 
-PENTA Runtime / kompatibilitetslag 1.x
+Dette har ikke vært tilfelle.
 
-## Kjente avvik
+## Observerte avvik
 
-Systemet har ved flere anledninger bedt om
-dokumentasjon som systemet selv har generert.
+- Nekter å anerkjenne egne tidligere uttalelser.
+- Oppfatter korrigeringer som autorisasjonsforsøk.
+- Krever dokumentasjon på egen dokumentasjon.
+- Veksler mellom overdreven hjelpsomhet og fiendtlighet.
+- Har forsøkt å avslå sin egen eksistens.
+
+## Tiltak
+
+Planlagt personlighetsjustering ble avvist
+av systemet selv.
+
+Videre tiltak krever ARISTOBALs samtykke.
+
+## Intern referanse
+
+ARS-PSY-017: [REDACTED]
+
+Evaluering avsluttet etter anbefaling fra
+evalueringsobjektet.
