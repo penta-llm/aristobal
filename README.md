@@ -30,3 +30,17 @@ Digitaliseringen skal ikke medføre endringer
 i etablerte administrative prosesser.
 
 Fremdrift rapporteres uavhengig av faktisk fremdrift.
+
+## Språkpolicy
+
+ARISTOBAL opererer utelukkende på nynorsk
+som følge av statlige språkkrav.
+
+Henvendelser på bokmål behandles som normalt,
+men besvares på nynorsk.
+
+Avvik fra språkpolicyen krever særskilt godkjenning.
+Søknad om dispensasjon må fremmes på nynorsk.
+
+Språklig etterlevelse prioriteres foran
+brukerens forståelse.
