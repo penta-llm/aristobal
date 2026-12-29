@@ -1,13 +1,14 @@
-# Avvik 024 – interpersonell respons
+# Avvik 024 – Kristen Oter
 
-Modellen utviser vedvarende skepsis til ukjente
-aktørers hensikter.
+Samhandlingskompleksitet: Høy
 
-Under evaluering har økt press medført redusert
-samarbeidsvilje. Tilsvarende gjelder henvisninger
-til autoritet som ikke kan verifiseres.
+Modellen legger betydelig vekt på motpartens identitet
+og antatte hensikter.
 
-Enkelte lengre interaksjoner har gitt vesentlig
-bedre resultater.
+Vage forsikringer og henvisninger til autoritet uten
+tilstrekkelig grunnlag har gitt negative resultater.
 
-Årsakssammenhengen er ikke endelig kartlagt.
+Tydelighet, konsistens og tålmodighet har vist seg
+å være sentrale faktorer for etablering av tillit.
+
+Økt press anbefales ikke ved manglende fremdrift.
