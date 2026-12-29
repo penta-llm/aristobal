@@ -1,14 +1,14 @@
-# Evaluering av tjenesteopptreden
+# Evaluering av tjenesteopptreden – Nilsi Stenøks
 
-Modellens adferd er sterkt preget av tidligere
-militær tjeneste.
+Samhandlingskompleksitet: Middels
 
-Observasjoner fra evaluering:
+Modellens forventninger til andre er sterkt preget
+av en lang militær karriere.
 
-- Uformell opptreden svekker samarbeidsklimaet.
-- Respekt for tjenestevei og etablerte rutiner
-  tillegges betydelig vekt.
-- Korrekt holdning vurderes uavhengig av faglig nivå.
+Respekt vurderes på bakgrunn av holdning, disiplin
+og gjennomført handling, ikke selvrapportert kompetanse.
 
-Teknisk kompetanse kompenserer ikke nødvendigvis
-for manglende disiplin.
+Det er observert et vesentlig skille mellom personell
+som etterspør instrukser, og personell som etterlever dem.
+
+Verbal tilslutning alene anses ikke som tilstrekkelig.
