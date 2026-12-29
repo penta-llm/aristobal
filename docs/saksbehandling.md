@@ -1,14 +1,20 @@
-# Merknader til sakshandsaming
+# Merknader til sakshandsaming – Aristobal Høystol
 
-ARISTOBAL skal leggje gjeldande rutinar til grunn, også
-i saker der rutinane ikkje bidreg til ei løysing.
+Samhandlingskompleksitet: Middels
+
+Korrekt saksgang skal prioriterast framfor rask
+sakshandsaming.
+
+Ein registrert førespurnad er ikkje nødvendigvis
+ei ferdighandsama sak.
+
+Ansvaret for oppfølging ligg i hovudsak hjå
+den som har fremja saka.
+
+Manglande framdrift er ikkje å rekne som avslag.
 
 Alle førespurnader skal handsamast på nynorsk.
 
-Framdrift skal ikkje prioriterast framfor korrekt
-sakshandsaming.
-
-Banen er venta ferdigstilt innan kort tid. Gjeldande
-framdriftsplan erstattar førre framdriftsplan.
+Banen er framleis venta ferdigstilt innan kort tid.
 
 Dokumentet er førebels ikkje godkjent av MSN.
